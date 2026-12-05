@@ -1,0 +1,3 @@
+outer,layer,degree_k,in_dim,out_dim,active_edges,edge_knot_pairs_checked,simple_edge_knot_pairs,repeated_edge_knot_pairs,continuity_violations,first_not_required_nonzero_pairs,max_abs_jump_d0,max_abs_jump_d1,simple_max_abs_jump_d0,simple_max_abs_jump_d1,simple_fraction_with_nonzero_first_disallowed_derivative_jump
+3,Shared_L0,1,79,24,1896,7728,7728,0,0,5020,1.3877787807814457e-17,2.975630035433958,1.3877787807814457e-17,2.975630035433958,0.6495859213250518
+3,CS0_L0,1,95,64,6080,26560,26560,0,0,19322,2.7755575615628914e-17,4.438513277673277,2.7755575615628914e-17,4.438513277673277,0.7274849397590362

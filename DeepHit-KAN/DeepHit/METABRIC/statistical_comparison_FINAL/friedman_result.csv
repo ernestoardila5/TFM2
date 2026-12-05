@@ -1,0 +1,2 @@
+n_blocks,n_models,friedman_chi2,df,p_value,kendall_W,warning
+5,5,13.120000000000005,4,0.010704095970221808,0.6560000000000002,Exploratory only: n=5 is too small for reliable chi-square approximation; repeated holdout splits are also not fully independent blocks.

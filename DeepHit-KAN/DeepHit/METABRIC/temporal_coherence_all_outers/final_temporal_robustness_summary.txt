@@ -1,0 +1,30 @@
+TEMPORAL ROBUSTNESS ACROSS ALL FIVE KAN1L OUTER MODELS
+========================================================================================
+
+This analysis compares the TOTAL feature-to-CIF effect, not internal hidden-node identities. This makes the comparison valid across separately trained KAN models whose hidden nodes can permute or change meaning.
+
+COHERENCE SUMMARY ACROSS OUTERS
+----------------------------------------------------------------------------------------
+         feature  horizon_1  horizon_2  n_outers  pearson_mean  pearson_min  pearson_max  spearman_mean  spearman_min  sign_agreement_mean  sign_agreement_min  zshape_rmse_mean  zshape_rmse_max
+             NPI        144        288         5      0.999604     0.998291     0.999996       0.998601      0.993007             1.000000            1.000000          0.020206         0.058457
+             NPI        144        432         5      0.998565     0.994597     0.999982       0.993007      0.979021             1.000000            1.000000          0.042229         0.103951
+             NPI        288        432         5      0.999657     0.998961     0.999995       0.994406      0.979021             1.000000            1.000000          0.022178         0.045591
+age_at_diagnosis        144        288         5      0.999910     0.999784     0.999994       1.000000      1.000000             1.000000            1.000000          0.011318         0.020761
+age_at_diagnosis        144        432         5      0.999696     0.999287     0.999983       1.000000      1.000000             1.000000            1.000000          0.021173         0.037773
+age_at_diagnosis        288        432         5      0.999933     0.999855     0.999996       1.000000      1.000000             1.000000            1.000000          0.010226         0.017033
+
+MAGNITUDE SUMMARY ACROSS OUTERS
+----------------------------------------------------------------------------------------
+         feature  horizon  n_outers  effect_mean  effect_sd  effect_median  effect_min  effect_max  positive_fraction_mean
+             NPI      144         5     0.030152   0.027600       0.013411    0.009960    0.071458                0.793813
+             NPI      288         5     0.055110   0.051716       0.024530    0.016170    0.132218                0.793308
+             NPI      432         5     0.074009   0.071089       0.033139    0.020021    0.179847                0.792298
+age_at_diagnosis      144         5     0.006653   0.004281       0.006310    0.002654    0.013433                0.774747
+age_at_diagnosis      288         5     0.011435   0.006656       0.010914    0.004931    0.021633                0.774495
+age_at_diagnosis      432         5     0.014862   0.008004       0.013854    0.006882    0.026884                0.774747
+
+INTERPRETATION RULES
+- Pearson/Spearman near +1: temporal curve shape is preserved.
+- sign_agreement near 1: direction of local effect is preserved across horizons.
+- zshape_rmse near 0: little shape change after removing scale.
+- Similar results across all five outer models indicate that the temporal coherence is not unique to OUTER 2.

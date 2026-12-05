@@ -1,0 +1,61 @@
+AUDIT OF EARLY PRUNING - KAN1L / METABRIC
+Log: run_KAN1L_CTD_5x8.log
+Outers: 5 | Runs: 40
+Logged baseline iterations: 200,600 (maximum budget 320,000)
+Average last logged step: 5015
+Runs ending before 8000: 27
+
+RANK CORRELATION: early best-so-far vs final best-so-far (within outer)
+step  mean_rho  min_rho
+  200  0.257743  0.047619
+  400  0.366867       0.0
+  600  0.304533  -0.19162
+  800  0.366438  -0.19162
+ 1000  0.356914  -0.19162
+ 1200  0.457143       0.0
+ 1600  0.555262  0.071429
+ 2000  0.579862  0.071429
+ 2400  0.661675  0.095238
+ 3000  0.736627  0.309524
+ 4000  0.842857  0.642857
+ 6000  0.948563  0.790433
+
+TOP POLICIES (ranked by winners retained, maximum regret, then savings)
+policy                               wins   max_regret  top3_recall  saving%
+1600:top3                            5/5    0.000000    0.667         53.54
+1600:top4 -> 3000:top3               5/5    0.000000    0.667         50.05
+1600:top4 -> 4000:top3               5/5    0.000000    0.667         49.05
+2000:top3                            5/5    0.000000    0.733         47.56
+2000:top4 -> 3000:top3               5/5    0.000000    0.733         45.26
+1600:top4                            5/5    0.000000    0.733         45.06
+2000:top4 -> 4000:top3               5/5    0.000000    0.733         44.27
+2400:top3                            5/5    0.000000    0.733         42.97
+2000:top6 -> 3000:top3               5/5    0.000000    0.733         40.88
+1600:top6 -> 3000:top3               5/5    0.000000    0.800         40.38
+2000:top4                            5/5    0.000000    0.800         40.28
+2400:top4 -> 3000:top3               5/5    0.000000    0.800         38.98
+2400:top4 -> 4000:top3               5/5    0.000000    0.800         37.99
+2000:top6 -> 4000:top3               5/5    0.000000    0.733         36.49
+2400:top6 -> 3000:top3               5/5    0.000000    0.800         36.09
+1600:top6 -> 4000:top3               5/5    0.000000    0.800         35.99
+
+SELECTED ONE-STAGE CHECKS (top 2 and top 4)
+1000:top2: 2/5 winners; max regret=0.0174; saving=71.49%
+1000:top4: 4/5 winners; max regret=0.0169; saving=52.34%
+1600:top2: 3/5 winners; max regret=0.0174; saving=61.42%
+1600:top4: 5/5 winners; max regret=0.0000; saving=45.06%
+2000:top2: 4/5 winners; max regret=0.0014; saving=52.94%
+2000:top4: 5/5 winners; max regret=0.0000; saving=40.28%
+3000:top2: 4/5 winners; max regret=0.0014; saving=40.08%
+3000:top4: 5/5 winners; max regret=0.0000; saving=28.22%
+4000:top2: 4/5 winners; max regret=0.0014; saving=28.12%
+4000:top4: 5/5 winners; max regret=0.0000; saving=19.34%
+
+LIMITATIONS:
+- Records only show improvements, not every instantaneous validation score; we reconstruct running maxima, not raw learning curves.
+- Scores rounded to 4 decimals; all boundary ties retained. Reported winners are based on rounded scores.
+- Last logged step is a proxy for iterations actually executed. Savings assume continuation of full optimizer/RNG/grid state and original stopping rules.
+- No measured wall-clock timings in this log. Architecture cost varies; iteration savings are NOT wall-time savings.
+- Different candidate sets and data across outers; rankings compared within each outer only.
+- Retrospective five groups of eight; the best simulated policy is exploratory and may overfit these logs. No guarantee for 24 or 40 new candidates or multi-fold averaged rankings.
+- Outer test scores are ignored. No architecture selected for final evaluation by this script.

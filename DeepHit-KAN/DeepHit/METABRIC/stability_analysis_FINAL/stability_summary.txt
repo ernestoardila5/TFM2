@@ -1,0 +1,38 @@
+STABILITY ANALYSIS - DEEPHIT-KAN 1L / ARCHITECTURE 2
+========================================================================
+
+DUPLICATES
+------------------------------------------------------------------------
+INIT original rows: 7
+INIT unique experimental configurations: 5
+SPLITS original rows: 7
+SPLITS unique experimental configurations: 5
+
+CLEAN RESULTS - INITIALIZATION STABILITY
+------------------------------------------------------------------------
+init_seed=7001 | split=1234 | valid_ctd=0.723478508600 | test_ctd=0.687038103465
+init_seed=7002 | split=1234 | valid_ctd=0.714504469214 | test_ctd=0.692148958633
+init_seed=7003 | split=1234 | valid_ctd=0.722979950856 | test_ctd=0.681375371917
+init_seed=7004 | split=1234 | valid_ctd=0.715501584701 | test_ctd=0.692196947884
+init_seed=7005 | split=1234 | valid_ctd=0.708771055162 | test_ctd=0.684422689318
+
+CLEAN RESULTS - SPLIT STABILITY
+------------------------------------------------------------------------
+split=2001 | init_seed=7001 | test_events=171 | test_censored=226 | valid_ctd=0.715348870979 | test_ctd=0.700970873786
+split=2002 | init_seed=7001 | test_events=169 | test_censored=228 | valid_ctd=0.692692807460 | test_ctd=0.650937454581
+split=2003 | init_seed=7001 | test_events=191 | test_censored=206 | valid_ctd=0.735895919574 | test_ctd=0.650575855139
+split=2004 | init_seed=7001 | test_events=168 | test_censored=229 | valid_ctd=0.708886852955 | test_ctd=0.699281845143
+split=2005 | init_seed=7001 | test_events=181 | test_censored=216 | valid_ctd=0.667889972388 | test_ctd=0.630444408194
+
+DESCRIPTIVE SUMMARY
+------------------------------------------------------------------------
+initialization: n=5, mean=0.687436, SD=0.004766, median=0.687038, IQR=0.007726, range=0.010822
+data_split: n=5, mean=0.666442, SD=0.031854, median=0.650937, IQR=0.048706, range=0.070526
+
+SD split / SD initialization = 6.684
+
+INTERPRETATION
+------------------------------------------------------------------------
+The fixed DeepHit-KAN architecture is substantially more stable to parameter initialization than to the train/test data partition. Therefore, in this experiment, the main observed source of performance variability is the composition of the data split rather than the initial random initialization of the network.
+
+Note: duplicate accidental reruns were not counted as additional independent observations. The first occurrence of each experimental configuration was retained, and all duplicates were documented in separate reports.

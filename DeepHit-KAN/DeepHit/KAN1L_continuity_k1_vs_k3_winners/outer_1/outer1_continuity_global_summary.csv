@@ -1,0 +1,2 @@
+outer,layers_audited,active_edges_total,edge_knot_pairs_checked,simple_edge_knot_pairs,repeated_edge_knot_pairs,continuity_violations,degrees_present,k3_simple_pairs,k3_simple_max_abs_jump_d0,k3_simple_max_abs_jump_d1,k3_simple_max_abs_jump_d2,k3_simple_max_abs_jump_d3,k3_simple_fraction_nonzero_jump_d3
+1,2,10776,105544,105544,0,0,3,105544,1.9255430583342559e-16,1.9984014443252818e-15,9.094947017729282e-13,1508566.7060281956,0.7928920639733192

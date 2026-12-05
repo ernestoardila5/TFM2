@@ -1,0 +1,3 @@
+architecture_id,outer_split_seed,inner_split_seed,init_seed,iterations_requested,development_n,test_n,test_events,test_censored,best_step,valid_ctd,test_ctd,model_path,normalizer_path
+2,1234,101234,7001,1000,1584,397,179,218,1000,0.711121398811,0.685214511949,METABRIC\stability_KAN1L\arch_2\split_1234\init_7001\models\model_best.pt,METABRIC\stability_KAN1L\arch_2\split_1234\init_7001\models\normalizer_best.npz
+2,1234,101234,7002,1000,1584,397,179,218,1000,0.703464976319,0.682191189174,METABRIC\stability_KAN1L\arch_2\split_1234\init_7002\models\model_best.pt,METABRIC\stability_KAN1L\arch_2\split_1234\init_7002\models\normalizer_best.npz

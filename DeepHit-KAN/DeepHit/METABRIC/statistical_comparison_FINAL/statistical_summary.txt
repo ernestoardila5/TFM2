@@ -1,0 +1,45 @@
+STATISTICAL COMPARISON OF SURVIVAL MODELS
+==============================================================================
+
+PAIRED DESIGN
+------------------------------------------------------------------------------
+Five model families are compared across the same five ordered outer splits (seeds 1234-1238).
+Higher concordance is better. Rank 1 denotes the best model within each outer split.
+
+DESCRIPTIVE RESULTS
+------------------------------------------------------------------------------
+           model  n     mean  sd_sample   median      min      max  mean_rank  wins_rank1
+     DeepHit-MLP  5 0.679673   0.009646 0.680167 0.665998 0.691543   1.400000           3
+   DeepHit-KAN1L  5 0.676877   0.025540 0.685251 0.640194 0.704126   2.000000           2
+        DeepSurv  5 0.648807   0.021651 0.650656 0.619783 0.672948   3.200000           0
+DeepHit-KANmulti  5 0.651444   0.018254 0.651762 0.627738 0.678107   4.000000           0
+             Cox  5 0.637458   0.025026 0.646973 0.602036 0.663051   4.400000           0
+
+FRIEDMAN GLOBAL TEST
+------------------------------------------------------------------------------
+chi2=13.120000, df=4, p=0.010704, Kendall_W=0.656000
+IMPORTANT: treat this p-value as exploratory. With only five blocks the asymptotic chi-square approximation is weak, and repeated holdout splits from one dataset overlap.
+
+PAIRWISE EXACT WILCOXON + HOLM
+------------------------------------------------------------------------------
+      model_A          model_B        W    p_raw  mean_A_minus_B  median_A_minus_B  A_wins  B_wins  ties   p_holm  significant_raw_0.05  significant_holm_0.05
+          Cox         DeepSurv 0.000000 0.062500       -0.011350         -0.011683       0       5     0 0.625000                 False                  False
+          Cox      DeepHit-MLP 0.000000 0.062500       -0.042216         -0.033194       0       5     0 0.625000                 False                  False
+          Cox    DeepHit-KAN1L 1.000000 0.125000       -0.039419         -0.038909       1       4     0 0.625000                 False                  False
+          Cox DeepHit-KANmulti 5.000000 0.625000       -0.013986         -0.001525       2       3     0 1.000000                 False                  False
+     DeepSurv      DeepHit-MLP 0.000000 0.062500       -0.030866         -0.029511       0       5     0 0.625000                 False                  False
+     DeepSurv    DeepHit-KAN1L 1.000000 0.125000       -0.028070         -0.027226       1       4     0 0.625000                 False                  False
+     DeepSurv DeepHit-KANmulti 7.000000 1.000000       -0.002637          0.006072       3       2     0 1.000000                 False                  False
+  DeepHit-MLP    DeepHit-KAN1L 6.000000 0.812500        0.002796          0.006292       3       2     0 1.000000                 False                  False
+  DeepHit-MLP DeepHit-KANmulti 0.000000 0.062500        0.028229          0.029946       5       0     0 0.625000                 False                  False
+DeepHit-KAN1L DeepHit-KANmulti 0.000000 0.062500        0.025433          0.012456       5       0     0 0.625000                 False                  False
+
+MAIN COMPARISON: DEEPHIT-MLP vs DEEPHIT-KAN1L
+------------------------------------------------------------------------------
+    model_A       model_B        W    p_raw  mean_A_minus_B  median_A_minus_B  A_wins  B_wins  ties   p_holm  significant_raw_0.05  significant_holm_0.05
+DeepHit-MLP DeepHit-KAN1L 6.000000 0.812500        0.002796          0.006292       3       2     0 1.000000                 False                  False
+
+STATISTICAL LIMITATION WITH n=5
+------------------------------------------------------------------------------
+For a two-sided exact Wilcoxon signed-rank test with n=5 non-zero paired differences, the smallest attainable p-value is 0.0625. Therefore, pairwise p<0.05 is impossible with only five paired observations, even if one model wins all five splits.
+Consequently, a non-significant Wilcoxon result here must not be interpreted as evidence that two models are equivalent.

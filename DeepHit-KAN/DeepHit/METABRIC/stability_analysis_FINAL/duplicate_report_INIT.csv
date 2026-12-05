@@ -1,0 +1,3 @@
+architecture_id,outer_split_seed,inner_split_seed,init_seed,iterations_requested,n_repetitions,test_ctd_min,test_ctd_max,valid_ctd_min,valid_ctd_max,test_ctd_spread,valid_ctd_spread
+2,1234,101234,7004,8000,2,0.692196947884,0.692196947884,0.715501584701,0.715501584701,0.0,0.0
+2,1234,101234,7005,8000,2,0.684422689318,0.684422689318,0.708771055162,0.708771055162,0.0,0.0

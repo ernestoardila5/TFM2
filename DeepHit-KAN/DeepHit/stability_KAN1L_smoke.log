@@ -1,0 +1,1434 @@
+==============================================================================================================
+KAN1L FIXED-ARCHITECTURE STABILITY
+==============================================================================================================
+Architectures: [2]
+Outer split seeds: [1234]
+Init seeds: [7001, 7002]
+Iterations: 1000
+Output: METABRIC\stability_KAN1L
+==============================================================================================================
+
+ARCHITECTURE 2 loaded from METABRIC\results_KAN1L_CTD\itr_2\hyperparameters_log.json
+{
+  "mb_size": 32,
+  "iteration": 8000,
+  "lr_train": 0.0001,
+  "keep_prob": 0.6,
+  "num_layers_shared": 1,
+  "num_layers_CS": 1,
+  "sum_nodes_shared": 64,
+  "mult_nodes_shared": 0,
+  "sum_nodes_CS": 32,
+  "mult_nodes_CS": 0,
+  "grid": 15,
+  "k": 3,
+  "grid_eps": 0.0,
+  "noise_scale": 0.5,
+  "grid_range": [
+    -3,
+    3
+  ],
+  "sparse_init": false,
+  "mult_arity": 2,
+  "alpha": 1.0,
+  "beta": 1.0,
+  "gamma": 0.0,
+  "out_path": "METABRIC/results_KAN1L_CTD/"
+}
+
+--------------------------------------------------------------------------------------------------------------
+ARCH=2 | OUTER_SPLIT=1234 | dev=1584 test=397 | test events=179 censored=218
+--------------------------------------------------------------------------------------------------------------
+TRAIN FIXED ARCH | inner_split_seed=101234 | init_seed=7001 | iterations=1000
+VALIDATION METRIC: Antolini C^td
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 986
+new grid negative diffs: 0
+new grid tiny diffs: 986
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 71 / 79
+dimensions updated: 4 / 79
+total: 79 / 79
+dimensions updated: 4 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 986
+new grid negative diffs: 0
+new grid tiny diffs: 986
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 71 / 143
+dimensions updated: 68 / 143
+total: 143 / 143
+dimensions updated: 68 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1029
+new grid negative diffs: 0
+new grid tiny diffs: 1029
+dimensions rejected by range: 1 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 3 / 79
+total: 79 / 79
+dimensions updated: 3 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1029
+new grid negative diffs: 0
+new grid tiny diffs: 1029
+dimensions rejected by range: 1 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 67 / 143
+total: 143 / 143
+dimensions updated: 67 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0200 | Loss: 12.9030
+updated.... C^td = 0.682739
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1017
+new grid negative diffs: 0
+new grid tiny diffs: 1017
+dimensions rejected by range: 2 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1017
+new grid negative diffs: 0
+new grid tiny diffs: 1017
+dimensions rejected by range: 2 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1015
+new grid negative diffs: 0
+new grid tiny diffs: 1015
+dimensions rejected by range: 2 / 79
+dimensions rejected by grid: 74 / 79
+dimensions updated: 3 / 79
+total: 79 / 79
+dimensions updated: 3 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1015
+new grid negative diffs: 0
+new grid tiny diffs: 1015
+dimensions rejected by range: 2 / 143
+dimensions rejected by grid: 74 / 143
+dimensions updated: 67 / 143
+total: 143 / 143
+dimensions updated: 67 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1003
+new grid negative diffs: 0
+new grid tiny diffs: 1003
+dimensions rejected by range: 3 / 79
+dimensions rejected by grid: 74 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1003
+new grid negative diffs: 0
+new grid tiny diffs: 1003
+dimensions rejected by range: 3 / 143
+dimensions rejected by grid: 74 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1001
+new grid negative diffs: 0
+new grid tiny diffs: 1001
+dimensions rejected by range: 3 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 3 / 79
+total: 79 / 79
+dimensions updated: 3 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1001
+new grid negative diffs: 0
+new grid tiny diffs: 1001
+dimensions rejected by range: 3 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 67 / 143
+total: 143 / 143
+dimensions updated: 67 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0400 | Loss: 12.5692
+updated.... C^td = 0.686015
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 988
+new grid negative diffs: 0
+new grid tiny diffs: 988
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 988
+new grid negative diffs: 0
+new grid tiny diffs: 988
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 6
+tiny-range dims: 6
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 964
+new grid negative diffs: 0
+new grid tiny diffs: 964
+dimensions rejected by range: 6 / 79
+dimensions rejected by grid: 72 / 79
+dimensions updated: 1 / 79
+total: 79 / 79
+dimensions updated: 1 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 20.575122833251953
+zero-range dims: 6
+tiny-range dims: 6
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 964
+new grid negative diffs: 0
+new grid tiny diffs: 964
+dimensions rejected by range: 6 / 143
+dimensions rejected by grid: 72 / 143
+dimensions updated: 65 / 143
+total: 143 / 143
+dimensions updated: 65 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0600 | Loss: 12.2821
+updated.... C^td = 0.696984
+|| ITR: 0800 | Loss: 11.5764
+updated.... C^td = 0.703394
+|| ITR: 1000 | Loss: 11.7677
+updated.... C^td = 0.711121
+
+RESULT | arch=2 split=1234 init=7001 | valid Ctd=0.711121 | test Ctd=0.685215
+TRAIN FIXED ARCH | inner_split_seed=101234 | init_seed=7002 | iterations=1000
+VALIDATION METRIC: Antolini C^td
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 5
+tiny-range dims: 5
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 974
+new grid negative diffs: 0
+new grid tiny diffs: 974
+dimensions rejected by range: 5 / 79
+dimensions rejected by grid: 72 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 5
+tiny-range dims: 5
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 974
+new grid negative diffs: 0
+new grid tiny diffs: 974
+dimensions rejected by range: 5 / 143
+dimensions rejected by grid: 72 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 2.0008533000946045
+x range max: 25.189315795898438
+zero-range dims: 0
+tiny-range dims: 0
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1045
+new grid negative diffs: 0
+new grid tiny diffs: 1045
+dimensions rejected by range: 0 / 79
+dimensions rejected by grid: 77 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 2.0008533000946045
+x range max: 25.189315795898438
+zero-range dims: 0
+tiny-range dims: 0
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1045
+new grid negative diffs: 0
+new grid tiny diffs: 1045
+dimensions rejected by range: 0 / 143
+dimensions rejected by grid: 77 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 989
+new grid negative diffs: 0
+new grid tiny diffs: 989
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 989
+new grid negative diffs: 0
+new grid tiny diffs: 989
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0200 | Loss: 13.1883
+updated.... C^td = 0.670026
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1030
+new grid negative diffs: 0
+new grid tiny diffs: 1030
+dimensions rejected by range: 1 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 3 / 79
+total: 79 / 79
+dimensions updated: 3 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1030
+new grid negative diffs: 0
+new grid tiny diffs: 1030
+dimensions rejected by range: 1 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 67 / 143
+total: 143 / 143
+dimensions updated: 67 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1002
+new grid negative diffs: 0
+new grid tiny diffs: 1002
+dimensions rejected by range: 3 / 79
+dimensions rejected by grid: 74 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 3
+tiny-range dims: 3
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1002
+new grid negative diffs: 0
+new grid tiny diffs: 1002
+dimensions rejected by range: 3 / 143
+dimensions rejected by grid: 74 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1029
+new grid negative diffs: 0
+new grid tiny diffs: 1029
+dimensions rejected by range: 1 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 3 / 79
+total: 79 / 79
+dimensions updated: 3 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 1
+tiny-range dims: 1
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1029
+new grid negative diffs: 0
+new grid tiny diffs: 1029
+dimensions rejected by range: 1 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 67 / 143
+total: 143 / 143
+dimensions updated: 67 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0400 | Loss: 12.5111
+updated.... C^td = 0.678929
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 79
+dimensions rejected by grid: 75 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 25.189315795898438
+zero-range dims: 2
+tiny-range dims: 2
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 1016
+new grid negative diffs: 0
+new grid tiny diffs: 1016
+dimensions rejected by range: 2 / 143
+dimensions rejected by grid: 75 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 79])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([79, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 79
+dimensions rejected by grid: 73 / 79
+dimensions updated: 2 / 79
+total: 79 / 79
+dimensions updated: 2 / 79
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+
+=== GRID UPDATE DIAGNOSTIC ===
+x shape: torch.Size([256, 143])
+x finite: True
+grid finite: True
+coef finite: True
+coef NaN: 0
+coef Inf: 0
+y_eval finite: True
+y_eval NaN: 0
+y_eval Inf: 0
+x range min: 0.0
+x range max: 17.825632095336914
+zero-range dims: 4
+tiny-range dims: 4
+new grid finite: True
+new grid shape: torch.Size([143, 22])
+new grid min diff: 0.0
+new grid zero diffs: 990
+new grid negative diffs: 0
+new grid tiny diffs: 990
+dimensions rejected by range: 4 / 143
+dimensions rejected by grid: 73 / 143
+dimensions updated: 66 / 143
+total: 143 / 143
+dimensions updated: 66 / 143
+updated coef finite: True
+updated coef NaN: 0
+updated coef Inf: 0
+final grid finite: True
+final coef finite: True
+GRID UPDATE OK
+==============================
+
+|| ITR: 0600 | Loss: 12.1050
+updated.... C^td = 0.688330
+|| ITR: 0800 | Loss: 11.8540
+updated.... C^td = 0.692888
+|| ITR: 1000 | Loss: 11.7859
+updated.... C^td = 0.703465
+
+RESULT | arch=2 split=1234 init=7002 | valid Ctd=0.703465 | test Ctd=0.682191
+
+==============================================================================================================
+DONE
+CSV: METABRIC\stability_KAN1L\stability_results.csv
+==============================================================================================================

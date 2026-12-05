@@ -1,0 +1,2 @@
+model_A,model_B,W,p_raw,mean_A_minus_B,median_A_minus_B,A_wins,B_wins,ties,p_holm,significant_raw_0.05,significant_holm_0.05
+DeepHit-MLP,DeepHit-KAN1L,6.0,0.8125,0.0027963999999999654,0.006291999999999964,3,2,0,1.0,False,False

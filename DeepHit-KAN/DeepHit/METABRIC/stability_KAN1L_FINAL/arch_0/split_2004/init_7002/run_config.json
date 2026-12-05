@@ -1,0 +1,34 @@
+{
+  "architecture_id": 0,
+  "source_hyperparameters": "METABRIC\\results_KAN1L_CTD\\itr_0\\hyperparameters_log.json",
+  "outer_split_seed": 2004,
+  "inner_split_seed": 102004,
+  "init_seed": 7002,
+  "iterations_requested": 8000,
+  "fixed_parser": {
+    "mb_size": 32,
+    "iteration": 8000,
+    "lr_train": 0.0001,
+    "keep_prob": 0.6,
+    "num_layers_shared": 1,
+    "num_layers_CS": 1,
+    "sum_nodes_shared": 8,
+    "mult_nodes_shared": 4,
+    "sum_nodes_CS": 16,
+    "mult_nodes_CS": 8,
+    "grid": 20,
+    "k": 3,
+    "grid_eps": 0.02,
+    "noise_scale": 0.1,
+    "grid_range": [
+      -1,
+      1
+    ],
+    "sparse_init": true,
+    "mult_arity": 2,
+    "alpha": 1.0,
+    "beta": 1.0,
+    "gamma": 0.0,
+    "out_path": "METABRIC\\stability_KAN1L_FINAL\\arch_0\\split_2004\\init_7002"
+  }
+}

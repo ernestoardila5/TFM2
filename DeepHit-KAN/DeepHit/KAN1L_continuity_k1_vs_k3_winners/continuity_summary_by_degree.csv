@@ -1,0 +1,3 @@
+degree_k,outers,simple_edge_knot_pairs,continuity_expected,violations_of_expected_continuity,max_abs_jump_required_d0,max_abs_jump_first_not_required_d1,fraction_nonzero_first_not_required_jump,max_abs_jump_required_d1,max_abs_jump_required_d2,max_abs_jump_first_not_required_d3
+1,"3,4",35506,C^0,0,5.551115123125783e-17,49.00384674197202,0.6923336900805498,,,
+3,"0,1,2",208514,C^2,0,1.388646142519434e-15,,0.801236367821825,2.842170943040401e-14,8.938935427747239e-12,79886023.509924
