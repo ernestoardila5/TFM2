@@ -1,0 +1,91 @@
+ Benchmark_Final/.gitignore                         |      3 [32m+[m
+ Benchmark_Final/README.md                          |     65 [32m+[m
+ .../architecture_paired_descriptive.csv            |      4 [32m+[m
+ .../backup_before_cox_smoke_fix/amendment.json     |      7 [32m+[m
+ .../backup_before_cox_smoke_fix/final.py           |    265 [32m+[m
+ .../holdout_v1/manifest.json                       |   2259 [32m+[m
+ .../smoke_v1/jobs/Cox/attempt_001/input.npz        |    Bin [31m0[m -> [32m38485[m bytes
+ .../smoke_v1/jobs/Cox/attempt_001/request.json     |   1285 [32m+[m
+ .../jobs/DeepSurv_C02/attempt_001/input.npz        |    Bin [31m0[m -> [32m30860[m bytes
+ .../jobs/DeepSurv_C02/attempt_001/normalizer.npz   |    Bin [31m0[m -> [32m1772[m bytes
+ .../jobs/DeepSurv_C02/attempt_001/prediction.npz   |    Bin [31m0[m -> [32m5456[m bytes
+ .../jobs/DeepSurv_C02/attempt_001/request.json     |   1298 [32m+[m
+ .../jobs/DeepSurv_C02/attempt_001/weights.npz      |    Bin [31m0[m -> [32m21434[m bytes
+ .../DeepSurv_C02/attempt_001/worker_result.json    |      1 [32m+[m
+ .../smoke_v1/jobs/DeepSurv_C02/completed.json      |     18 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C04/attempt_001/input.npz  |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/KAN1L_C04/attempt_001/normalizer.npz      |    Bin [31m0[m -> [32m2044[m bytes
+ .../jobs/KAN1L_C04/attempt_001/pmf_validation.json |      7 [32m+[m
+ .../jobs/KAN1L_C04/attempt_001/prediction.npz      |    Bin [31m0[m -> [32m13813221[m bytes
+ .../jobs/KAN1L_C04/attempt_001/request.json        |   1309 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C04/attempt_001/weights.pt |    Bin [31m0[m -> [32m1744219[m bytes
+ .../jobs/KAN1L_C04/attempt_001/worker_result.json  |     12 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C04/completed.json         |     19 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C06/attempt_001/input.npz  |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/KAN1L_C06/attempt_001/normalizer.npz      |    Bin [31m0[m -> [32m2044[m bytes
+ .../jobs/KAN1L_C06/attempt_001/pmf_validation.json |      7 [32m+[m
+ .../jobs/KAN1L_C06/attempt_001/prediction.npz      |    Bin [31m0[m -> [32m13751243[m bytes
+ .../jobs/KAN1L_C06/attempt_001/request.json        |   1309 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C06/attempt_001/weights.pt |    Bin [31m0[m -> [32m2072923[m bytes
+ .../jobs/KAN1L_C06/attempt_001/worker_result.json  |     12 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C06/completed.json         |     19 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C10/attempt_001/input.npz  |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/KAN1L_C10/attempt_001/normalizer.npz      |    Bin [31m0[m -> [32m2044[m bytes
+ .../jobs/KAN1L_C10/attempt_001/pmf_validation.json |      7 [32m+[m
+ .../jobs/KAN1L_C10/attempt_001/prediction.npz      |    Bin [31m0[m -> [32m14999730[m bytes
+ .../jobs/KAN1L_C10/attempt_001/request.json        |   1309 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C10/attempt_001/weights.pt |    Bin [31m0[m -> [32m2016027[m bytes
+ .../jobs/KAN1L_C10/attempt_001/worker_result.json  |     12 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C10/completed.json         |     19 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C14/attempt_001/input.npz  |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/KAN1L_C14/attempt_001/normalizer.npz      |    Bin [31m0[m -> [32m2044[m bytes
+ .../jobs/KAN1L_C14/attempt_001/pmf_validation.json |      7 [32m+[m
+ .../jobs/KAN1L_C14/attempt_001/prediction.npz      |    Bin [31m0[m -> [32m13750689[m bytes
+ .../jobs/KAN1L_C14/attempt_001/request.json        |   1309 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C14/attempt_001/weights.pt |    Bin [31m0[m -> [32m2116315[m bytes
+ .../jobs/KAN1L_C14/attempt_001/worker_result.json  |     12 [32m+[m
+ .../smoke_v1/jobs/KAN1L_C14/completed.json         |     19 [32m+[m
+ .../jobs/KANMulti_C05/attempt_001/input.npz        |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/KANMulti_C05/attempt_001/normalizer.npz   |    Bin [31m0[m -> [32m2044[m bytes
+ .../KANMulti_C05/attempt_001/pmf_validation.json   |      7 [32m+[m
+ .../jobs/KANMulti_C05/attempt_001/prediction.npz   |    Bin [31m0[m -> [32m13446204[m bytes
+ .../jobs/KANMulti_C05/attempt_001/request.json     |   1309 [32m+[m
+ .../jobs/KANMulti_C05/attempt_001/weights.pt       |    Bin [31m0[m -> [32m4962903[m bytes
+ .../KANMulti_C05/attempt_001/worker_result.json    |     12 [32m+[m
+ .../smoke_v1/jobs/KANMulti_C05/completed.json      |     19 [32m+[m
+ .../smoke_v1/jobs/MLP_C01/attempt_001/input.npz    |    Bin [31m0[m -> [32m38485[m bytes
+ .../jobs/MLP_C01/attempt_001/normalizer.npz        |    Bin [31m0[m -> [32m2044[m bytes
+ .../jobs/MLP_C01/attempt_001/pmf_validation.json   |      7 [32m+[m
+ .../jobs/MLP_C01/attempt_001/prediction.npz        |    Bin [31m0[m -> [32m15314989[m bytes
+ .../smoke_v1/jobs/MLP_C01/attempt_001/request.json |   1298 [32m+[m
+ .../smoke_v1/jobs/MLP_C01/attempt_001/weights.pt   |    Bin [31m0[m -> [32m9558573[m bytes
+ .../jobs/MLP_C01/attempt_001/worker_result.json    |     12 [32m+[m
+ .../smoke_v1/jobs/MLP_C01/completed.json           |     19 [32m+[m
+ .../smoke_v1/manifest.json                         |   1545 [32m+[m
+ .../backup_before_cox_smoke_fix/test_final.py      |     70 [32m+[m
+ Benchmark_Final/final.py                           |    265 [32m+[m
+ Benchmark_Final/fix_smoke.py                       |     64 [32m+[m
+ Benchmark_Final/frozen_plan.json                   |    246 [32m+[m
+ Benchmark_Final/nested_paired_descriptive.csv      |      5 [32m+[m
+ Benchmark_Final/statistical_comparison.py          |    137 [32m+[m
+ Benchmark_Final/test_final.py                      |     70 [32m+[m
+ Benchmark_KAN1L/.gitignore                         |      4 [32m+[m
+ Benchmark_KAN1L/README.md                          |    106 [32m+[m
+ Benchmark_KAN1L/architecture.py                    |    432 [32m+[m
+ Benchmark_KAN1L/diagnose_pmf.py                    |     78 [32m+[m
+ .../diagnostics/C24_O2_I2_zmj6a25v/input.npz       |    Bin [31m0[m -> [32m40174[m bytes
+ .../diagnostics/C24_O2_I2_zmj6a25v/normalizer.npz  |    Bin [31m0[m -> [32m2044[m bytes
+ .../diagnostics/C24_O2_I2_zmj6a25v/request.json    |   1309 [32m+[m
+ .../diagnostics/C24_O2_I2_zmj6a25v/weights.pt      |    Bin [31m0[m -> [32m3404123[m bytes
+ Benchmark_KAN1L/resume_pmf.py                      |    184 [32m+[m
+ Benchmark_KAN1L/test_architecture.py               |    113 [32m+[m
+ Benchmark_Nested/.gitignore                        |      4 [32m+[m
+ Benchmark_Nested/README.md                         |    125 [32m+[m
+ Benchmark_Nested/benchmark.py                      |    277 [32m+[m
+ Benchmark_Nested/benchmark_nested_run.log          | 213108 [32m++++++++++++++++++[m
+ Benchmark_Nested/fit_worker.py                     |    117 [32m+[m
+ Benchmark_Nested/legacy_deepsurv_worker.py         |     59 [32m+[m
+ Benchmark_Nested/metrics.py                        |     93 [32m+[m
+ Benchmark_Nested/requirements-modern.txt           |     12 [32m+[m
+ Benchmark_Nested/test_protocol.py                  |     52 [32m+[m
+ 90 files changed, 231751 insertions(+)

@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "input.npz": "127b708dd83eaecd2db0dd8d0ad348875a1801390d9e2199bca65fab6065a5f2",
+    "normalizer.npz": "bd186a5af59256cfc8e30876bbf1d99887cd4bcbae4f236afcf8b6e5984cf9f6",
+    "prediction.npz": "f20de2df492c133e2d9e389553d86211c587f85bffc810a975b6f47b2efbf39b",
+    "request.json": "49b62c813a0bdccbb0f8202f34ec7ad2b12ecbd4ee327f317e7a71681f90d0da",
+    "training.log": "2fee096c0ede2f741cced8a5e81a100675d0ddf2cd679106c2d48759fdd041da",
+    "weights.npz": "d7a6bc4f1511faa5d9cd1cf945d895b67fff2b94b6ce33b32dc2a105ef8f6033",
+    "worker_result.json": "8068e9a4c409351f54fed0b973749a75f7b5c2f77dd2f3b91e7130f5226d0aa5"
+  },
+  "attempt": "attempt_001",
+  "best_step": 2,
+  "elapsed_s": 20.87551999092102,
+  "id": "DeepSurv_C02",
+  "parameters": 5185,
+  "signature": "c3e4bbb5e406b8dc4dbd4aca5f65278e6dd146e8795c2aec21551888538f36c2",
+  "wall_seconds": 30.691465300042182
+}

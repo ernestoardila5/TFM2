@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "input.npz": "67457c6f3d2b835d6909cc0d9fa2020e42429556cbc0bfe7996cb399dcf8a052",
+    "normalizer.npz": "626476588b5287082cdc7065e92e65ce4493df19a25c9b96c3bb87e6967cb767",
+    "pmf_validation.json": "c8e1cf0d3887f48bc2d55822f0ad7db42fd050f6d1e61af1ca46a86f1f1d86e2",
+    "prediction.npz": "56ef6321cb9f79a58635b5fb2a78170a605c1d6c8f7d5da257e8e258bc8c1569",
+    "request.json": "4587353285ba8fc22150c9b93535499d60d0ee20ed4eccc818a401994d289efe",
+    "training.log": "5ddcc2767cbb9bf64ec2aaa9019a66dbd042c728d06128076e1ca56813cb7d27",
+    "weights.pt": "f00e8e131958a76aa15640c445e2cac60eab77e7e78ab4f7220957114387ad5c",
+    "worker_result.json": "d9ff5ca655409ca9b5ebbcadc37ebe16fddd71b0197ee9dc3dd1fd51e4f842e6"
+  },
+  "attempt": "attempt_001",
+  "best_step": 2,
+  "elapsed_s": 5.6756881000474095,
+  "id": "MLP_C01",
+  "parameters": 2388061,
+  "signature": "4ed928118f7d1d99fd76dfc118e53b1656f6d7c34eb9841fe54611e4f3f3f3eb",
+  "wall_seconds": 6.559911699965596
+}

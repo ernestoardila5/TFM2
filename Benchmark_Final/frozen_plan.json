@@ -1,0 +1,246 @@
+{
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261209,
+  "inputs": {
+    "Benchmark_KAN1L/kan1l_verify.log": "0a3ff51f3e7af8139b51153141f943041e792d9ca7a46f2d1812155313e95ebf",
+    "Benchmark_KAN1L/outputs/kan1l_selection_v1/all_completed.csv": "d61a1b5dd670244c4984120da7ad9a6080d696cdff03f43745e329a2aab9d9ac",
+    "Benchmark_KAN1L/outputs/kan1l_selection_v1/manifest.json": "f235c5394c6a7a13cc38f64f4c9b417ae941bfbcf3b68606d4a19b20f536f8f9",
+    "Benchmark_KAN1L/outputs/kan1l_selection_v1/pmf_amendment.json": "9e4ad647c8f600866ce7d0bec4879da306123509e7c19423ecaa4d8545ae7f1c",
+    "Benchmark_KAN1L/outputs/kan1l_selection_v1/shortlist_FINAL.json": "f891078a79a4ddac23ccee42cf11dc6adcb9621a7bb1c66f2c8f5080f0177cc4",
+    "Benchmark_KAN1L/resume_pmf.py": "2a654525f0ba38669c1afb6ab54ca412fd45dd99f86e3ca7e6656fd937376bc1",
+    "Benchmark_Nested/outputs/nested_v1/all_completed.csv": "941ba7462ae52fcb98b0550926180a413984e04d59b3fedeae4f2a024122de40",
+    "Benchmark_Nested/outputs/nested_v1/manifest.json": "947c5fea6cb78fc2ab8fa8b270eb0d560fd403efb12824bc087f9b2b4ccdd56d"
+  },
+  "limitations": [
+    "METABRIC historically explored; internal holdout, not external",
+    "Single fixed initialization per final model; bootstrap conditional on fitted models",
+    "Only primary contrast C14 minus MLP designated before holdout; other contrasts exploratory, unadjusted intervals",
+    "No model switching or tuning on holdout",
+    "Ctd strict ties zero, original float32 cumulative PMF; half ties and normalization sensitivity secondary",
+    "PMF phase 2 amendment applied uniformly to all final DeepHit fits, absolute sum error <=1e-4 float64; no renormalization for primary"
+  ],
+  "models": [
+    {
+      "candidate": 14,
+      "family": "kan1l",
+      "hp": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "grid": 20,
+        "grid_eps": 0.02,
+        "grid_range": [
+          -2,
+          2
+        ],
+        "iteration": 8000,
+        "k": 3,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "mult_arity": 2,
+        "mult_nodes_CS": 0,
+        "mult_nodes_shared": 4,
+        "noise_scale": 0.5,
+        "num_layers_CS": 1,
+        "num_layers_shared": 1,
+        "sparse_init": true,
+        "sum_nodes_CS": 32,
+        "sum_nodes_shared": 16
+      },
+      "id": "KAN1L_C14",
+      "inner_mean": 0.6908038606595388,
+      "inner_sd": 0.020442333907118578,
+      "steps": 7800
+    },
+    {
+      "candidate": 6,
+      "family": "kan1l",
+      "hp": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "grid": 20,
+        "grid_eps": 0.02,
+        "grid_range": [
+          -2,
+          2
+        ],
+        "iteration": 8000,
+        "k": 1,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "mult_arity": 2,
+        "mult_nodes_CS": 0,
+        "mult_nodes_shared": 4,
+        "noise_scale": 0.5,
+        "num_layers_CS": 1,
+        "num_layers_shared": 1,
+        "sparse_init": true,
+        "sum_nodes_CS": 32,
+        "sum_nodes_shared": 16
+      },
+      "id": "KAN1L_C06",
+      "inner_mean": 0.6887076145928036,
+      "inner_sd": 0.02109014080541075,
+      "steps": 7600
+    },
+    {
+      "candidate": 4,
+      "family": "kan1l",
+      "hp": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "grid": 5,
+        "grid_eps": 0.1,
+        "grid_range": [
+          -2,
+          2
+        ],
+        "iteration": 8000,
+        "k": 3,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "mult_arity": 2,
+        "mult_nodes_CS": 0,
+        "mult_nodes_shared": 4,
+        "noise_scale": 0.3,
+        "num_layers_CS": 1,
+        "num_layers_shared": 1,
+        "sparse_init": true,
+        "sum_nodes_CS": 32,
+        "sum_nodes_shared": 8
+      },
+      "id": "KAN1L_C04",
+      "inner_mean": 0.6885851172027501,
+      "inner_sd": 0.015569984243952369,
+      "steps": 4800
+    },
+    {
+      "candidate": 10,
+      "family": "kan1l",
+      "hp": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "grid": 5,
+        "grid_eps": 0.1,
+        "grid_range": [
+          -3,
+          3
+        ],
+        "iteration": 8000,
+        "k": 1,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "mult_arity": 2,
+        "mult_nodes_CS": 0,
+        "mult_nodes_shared": 0,
+        "noise_scale": 0.5,
+        "num_layers_CS": 1,
+        "num_layers_shared": 1,
+        "sparse_init": false,
+        "sum_nodes_CS": 32,
+        "sum_nodes_shared": 64
+      },
+      "id": "KAN1L_C10",
+      "inner_mean": 0.6873636079361557,
+      "inner_sd": 0.013818067159207494,
+      "steps": 1800
+    },
+    {
+      "candidate": 1,
+      "family": "mlp",
+      "hp": {
+        "active_fn": "relu",
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "h_dim_CS": 200,
+        "h_dim_shared": 100,
+        "iteration": 8000,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "num_layers_CS": 3,
+        "num_layers_shared": 5
+      },
+      "id": "MLP_C01",
+      "inner_mean": 0.6873581439320705,
+      "inner_sd": 0.013459844015984263,
+      "steps": 1600
+    },
+    {
+      "candidate": 2,
+      "family": "deepsurv",
+      "hp": {
+        "L2_reg": 4.6593974609375,
+        "activation": "rectify",
+        "batch_norm": false,
+        "dropout": 0.3,
+        "hidden_layers_sizes": [
+          64
+        ],
+        "learning_rate": 0.003,
+        "lr_decay": 0.00055220703125,
+        "momentum": 0.8109013671875,
+        "n_in": 79,
+        "standardize": false
+      },
+      "id": "DeepSurv_C02",
+      "inner_mean": 0.6605822323965354,
+      "inner_sd": 0.013974962914686218,
+      "steps": 200
+    },
+    {
+      "candidate": 5,
+      "family": "kanmulti",
+      "hp": {
+        "alpha": 1.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "grid": 5,
+        "grid_eps": 0.1,
+        "grid_range": [
+          -1,
+          1
+        ],
+        "iteration": 8000,
+        "k": 1,
+        "keep_prob": 0.6,
+        "lr_train": 0.0001,
+        "mb_size": 32,
+        "mult_arity": 2,
+        "mult_nodes_CS": 4,
+        "mult_nodes_shared": 0,
+        "noise_scale": 0.3,
+        "num_layers_CS": 3,
+        "num_layers_shared": 3,
+        "sparse_init": false,
+        "sum_nodes_CS": 64,
+        "sum_nodes_shared": 64
+      },
+      "id": "KANMulti_C05",
+      "inner_mean": 0.6698956073195258,
+      "inner_sd": 0.013767831658581852,
+      "steps": 400
+    },
+    {
+      "candidate": 0,
+      "family": "cox",
+      "hp": {},
+      "id": "Cox",
+      "inner_mean": null,
+      "inner_sd": null,
+      "steps": 0
+    }
+  ],
+  "primary_comparator": "MLP_C01",
+  "primary_model": "KAN1L_C14",
+  "seed": 9501,
+  "version": 1
+}

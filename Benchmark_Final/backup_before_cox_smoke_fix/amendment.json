@@ -1,0 +1,7 @@
+{
+  "change": "Smoke only: outer_0 inner_0 -> outer_0 development/test, both inside development; previous Cox outer fit succeeded",
+  "old_script_sha256": "74fef7ec66cc230701ee7ee36cd9f7fd6529a29921ae1a9272d1722e3cdaa844",
+  "new_script_sha256": "bcced2748f5fef7676e78af06eab3bcd7a3755a16b9c86f0ea2b4c7a187e94cd",
+  "frozen_plan_sha256": "829b112e772e8f80c1c9a24577922124fa7ed863101cc060773896a342ce3189",
+  "holdout_training_or_evaluation": "not performed by this repair"
+}

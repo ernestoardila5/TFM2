@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "input.npz": "67457c6f3d2b835d6909cc0d9fa2020e42429556cbc0bfe7996cb399dcf8a052",
+    "normalizer.npz": "626476588b5287082cdc7065e92e65ce4493df19a25c9b96c3bb87e6967cb767",
+    "pmf_validation.json": "203f987b758d8dc9a3dc71a013ce71250751ae99c8425bb71fe0f80e835dacb1",
+    "prediction.npz": "66a7c9a03077456b5277a1f698c3e81b91e91d9ff0da77e488daa1c938f0b71c",
+    "request.json": "a03ef6c24feb1185dd9702d3828acd151d2ae4f658dbe59b43363419e3ffaa7a",
+    "training.log": "451f0c4d1c2b6298dec9412603162812b406b51929989b69463dda372ec6b27d",
+    "weights.pt": "c2df6435aa9a826fadfa34d2888fe56e96d8624ed4206aa2d1b835ed8f49525d",
+    "worker_result.json": "2ed9b4f978ded53fcacb01d8440e911580bf25c33f6e03ece914e947430ee9d3"
+  },
+  "attempt": "attempt_001",
+  "best_step": 2,
+  "elapsed_s": 12.863043300341815,
+  "id": "KAN1L_C14",
+  "parameters": 511869,
+  "signature": "7e6d79bb36459afcd73491068c231b5bb6fac9d8278fb0328465cd6937a87242",
+  "wall_seconds": 13.941940700169653
+}

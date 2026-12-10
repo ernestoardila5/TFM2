@@ -1,0 +1,12 @@
+# Use existing working DeepHit environment if possible; do not upgrade it blindly.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+lifelines
+matplotlib
+sympy
+PyYAML
+tqdm
+h5py

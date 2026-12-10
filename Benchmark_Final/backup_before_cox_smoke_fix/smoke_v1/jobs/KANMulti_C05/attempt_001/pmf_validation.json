@@ -1,0 +1,7 @@
+{
+  "checked_rows": 423,
+  "max_absolute_sum_error": 6.558402674272656e-07,
+  "policy": "absolute float64 sum error <=1e-4; unchanged raw PMF",
+  "request_sha256": "8daf15b2830700a52acf732530ddadaea0bc8688b10075a614491c33fee26cf5",
+  "rows_exceeding_old_check": 0
+}

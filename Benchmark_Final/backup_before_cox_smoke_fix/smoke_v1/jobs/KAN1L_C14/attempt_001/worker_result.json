@@ -1,0 +1,12 @@
+{
+  "best_step": 2,
+  "best_valid": null,
+  "history": [
+    {
+      "step": 2,
+      "loss": 10.844066143035889
+    }
+  ],
+  "parameters": 511869,
+  "elapsed_s": 12.863043300341815
+}
